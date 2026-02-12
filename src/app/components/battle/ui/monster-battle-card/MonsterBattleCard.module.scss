@@ -1,0 +1,87 @@
+@import '../../../../variables.scss';
+
+.battleCardPlayer {
+  padding: 20px;
+  height: 415px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  border-radius: 7px;
+  box-shadow: $box-shadow;
+}
+
+.centralized {
+  display: flex !important;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  text-align: center;
+  width: 100%;
+}
+
+.position {
+  display: block;
+  align-items: auto;
+  justify-content: auto;
+}
+
+.image {
+  width: 100%;
+  max-width: 283px;
+  max-height: 178px;
+  height: auto;
+  border-radius: 7px;
+}
+
+.monsterName {
+  font-style: normal;
+  font-weight: 400;
+  font-size: 22px;
+  line-height: 42px;
+  margin: 0 0 12px 0;
+  border-bottom: 1px solid $grey;
+  width: 100%;
+}
+
+.statsContainer {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.statItem {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.statLabel {
+  font-style: normal;
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 19px;
+}
+
+.progressBar {
+  width: 100%;
+  height: 8px;
+  background-color: $progress-bar-background;
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.progressFill {
+  height: 100%;
+  background-color: $progress-bar-color;
+  border-radius: 4px;
+  transition: width 0.3s ease;
+}
+
+.title {
+  font-style: normal;
+  font-weight: 400;
+  font-size: 36px;
+  line-height: 42px;
+}
